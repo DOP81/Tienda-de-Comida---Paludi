@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gastronomía Profesional | Tienda de Comidas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Gastronomía Profesional</div>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#resenas">Reseñas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="inicio">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Sabor Artesanal en tu Mesa</h1>
+                <p>Ingredientes frescos, procesos lentos, resultados brutales.</p>
+                <div class="video-container">
+                    <iframe 
+                        width="450" 
+                        height="350" 
+                        src="https://www.youtube.com/embed/xPPLbEFbCAo" 
+                        title="Restaurant Ad Video Template (Editable)" 
+                        frameborder="0" 
+                        allow="accelerometer; 
+                        autoplay; 
+                        clipboard-write; 
+                        encrypted-media; 
+                        gyroscope; 
+                        picture-in-picture; 
+                        web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos" class="productos-section">
+            <h2>Nuestra Selección</h2>
+            <div class="productos-container">
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500" alt="Comida">
+                    <h3>Bowl Saludable</h3>
+                    <p>Mix de verdes, quinoa y aderezo de la casa.</p>
+                    <span class="precio">$12.500</span>
+                </article>
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=500" alt="Pizza">
+                    <h3>Pizza Napolitana</h3>
+                    <p>Masa madre, 48hs de fermentación.</p>
+                    <span class="precio">$15.000</span>
+                </article>
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1565299543923-37dd37887442?q=80&w=500&auto=format&fit=crop" alt="Pancakes Especiales con frutos rojos">
+                    <h3>Pancakes Especiales</h3>
+                    <p>Con miel orgánica y frutos rojos.</p>
+                    <span class="precio">$9.800</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="resenas" class="resenas-section">
+    <h2>Testimonios de Clientes</h2>
+    <div class="resenas-grid">
+        <div class="resena-item">
+            <p>"La puntualidad y la calidad de los ingredientes son los pilares de este servicio. Altamente recomendable para eventos corporativos."</p>
+            <span>- Ing. Roberto Gómez</span>
+        </div>
+        <div class="resena-item">
+            <p>"Una propuesta gastronómica seria, con sabores equilibrados y una presentación impecable."</p>
+            <span>- Lic. Marta Rodriguez</span>
+        </div>
+    </div>
+</section>
+
+        <section id="contacto" class="contacto-section">
+            <h2>Hacé tu pedido</h2>
+            <form action="https://formspree.io/f/tu-id-aca" method="POST">
+                <input type="text" name="name" placeholder="Tu Nombre" required>
+                <input type="email" name="email" placeholder="Tu Email" required>
+                <textarea name="message" placeholder="¿Qué te vas a pedir?" required></textarea>
+                <button type="submit">Enviar Pedido</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+    <div class="footer-container">
+        <div class="footer-info">
+            <h3>Contacto</h3>
+            <p>Av. Corrientes 1234, CABA, Argentina</p>
+            <p>Tel: +54 11 4567-8900</p>
+            <p>Email: info@gastronomia-profesional.com</p>
+        </div>
+        <div class="footer-maps">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.0167132768406!2d-58.3841506!3d-34.6037389!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzTCsDM2JzEzLjUiUyA1OMKwMjMnMDIuOSJX!5e0!3m2!1ses!2sar!4v1630000000000" width="300" height="150" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+        <div class="footer-social">
+            <h3>Seguinos</h3>
+            <div class="social-links">
+                <a href="#">LinkedIn</a> | <a href="#">Instagram</a> | <a href="#">Facebook</a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Gastronomía Profesional - Todos los derechos reservados.</p>
+    </div>
+</footer>
+
+</body>
+</html>
